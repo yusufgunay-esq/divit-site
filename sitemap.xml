@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://yusufgunay-esq.github.io/divit-site/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/divit-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/divit-site/en/"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://yusufgunay-esq.github.io/divit-site/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/divit-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/divit-site/"/>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+</urlset>

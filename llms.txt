@@ -1,0 +1,22 @@
+# Divit
+
+> Divit is a calm, offline desktop writing app for Windows. The user writes markdown and sees prose, never markup. Selecting text reveals real color. No account, no cloud, no subscription.
+
+- Product page (TR): https://yusufgunay-esq.github.io/divit-site/
+- Product page (EN): https://yusufgunay-esq.github.io/divit-site/en/
+- Download (Microsoft Store): https://apps.microsoft.com/detail/9PMPC54QC459
+- Privacy policy: https://yusufgunay-esq.github.io/divit-site/en/privacy.html
+
+## What it is
+
+Divit is a Windows desktop app (Electron) for long-form writing: novels, screenplays, notes. The name is the Ottoman portable ink-and-pen set that a scribe carried.
+
+## Key facts
+
+- Developer: Yusuf Günay (GÜNAY), independent.
+- Platform: Windows 10 and 11, distributed on Microsoft Store (also NSIS installer).
+- Price: one-time purchase, no subscription, no ads, no tracking.
+- Languages of the interface: Turkish, English, German, Spanish, French, Arabic (RTL), Japanese, Korean.
+- Privacy: zero data collection; all documents and settings stay on the user's disk; the app works fully offline. Voice dictation downloads a local model only on explicit user request.
+- File formats: reads and writes .md and .fountain; imports and exports .docx and .odt; exports PDF.
+- Differentiators: the screen always shows formatted prose (the user never sees markdown source), inline real color chosen from a selection toolbar, per-document typeface and mode (book, screenplay, notes), version history, image paste that files images beside the document, Turkish spell check that never flags proper nouns.

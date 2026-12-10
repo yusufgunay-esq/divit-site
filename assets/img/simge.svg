@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs><linearGradient id="zemin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F4F1EB"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="url(#zemin)"/>
+  <path fill="#1B1A17" fill-rule="evenodd" d="M 210 198 a 102 102 0 1 0 0.1 0 z M 170.13 326.12 A 56 68 -35 0 1 261.87 261.88 A 56 68 -35 0 1 170.13 326.12 Z"/>
+  <path fill="#1B1A17" d="M 296 92 L 340 112 L 312 404 L 280 404 Z"/>
+  <rect x="344" y="354" width="52" height="52" rx="6" transform="rotate(45 370 380)" fill="#D6482C"/>
+</svg>
