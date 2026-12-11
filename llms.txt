@@ -2,11 +2,11 @@
 
 > Divit is a calm, offline desktop writing app for Windows. The user writes markdown and sees prose, never markup. Selecting text reveals real color. No account, no cloud, no subscription.
 
-- Product page (EN): https://yusufgunay-esq.github.io/divit-site/
-- Product page (TR): https://yusufgunay-esq.github.io/divit-site/tr/
-- Download (Microsoft Store): https://apps.microsoft.com/detail/9PMPC54QC459
-- Privacy policy: https://yusufgunay-esq.github.io/divit-site/privacy.html
-- Contact: yusufgunay@gmail.com
+- [Product page (EN)](https://yusufgunay-esq.github.io/divit-site/)
+- [Product page (TR)](https://yusufgunay-esq.github.io/divit-site/tr/)
+- [Download (Microsoft Store)](https://apps.microsoft.com/detail/9PMPC54QC459)
+- [Privacy policy](https://yusufgunay-esq.github.io/divit-site/privacy.html)
+- Contact: [yusufgunay@gmail.com](mailto:yusufgunay@gmail.com)
 
 ## What it is
 
