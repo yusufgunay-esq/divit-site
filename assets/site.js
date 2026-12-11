@@ -108,5 +108,14 @@
     Array.prototype.forEach.call(ogeler, function (el) {
       gozcu.observe(el);
     });
+    /* klavyeyle gelen odak, görünmeyen bir öğeye düşmesin */
+    document.addEventListener('focusin', function (e) {
+      var kap = e.target.closest && e.target.closest('[data-beliren]');
+      if (kap && !kap.classList.contains('gorunur')) {
+        kap.style.transition = 'none';
+        kap.classList.add('gorunur');
+        gozcu.unobserve(kap);
+      }
+    });
   }
 })();

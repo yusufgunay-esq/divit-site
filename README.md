@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="assets/img/renk.webp"><img src="assets/img/renk.webp" alt="Selecting a word raises the color bar" width="720"></a>
+  <a href="assets/img/renk-en.webp"><img src="assets/img/renk-en.webp" alt="Selecting a word raises the color bar" width="720"></a>
 </p>
 
 ## Why people keep it open
@@ -31,8 +31,8 @@
 
 | | |
 |---|---|
-| <img src="assets/img/senaryo.webp" alt="Screenplay mode"><br><sub>Screenplays: .fountain in, .fountain out</sub> | <img src="assets/img/kitap.webp" alt="Book mode"><br><sub>Books: each document keeps its own typeface</sub> |
-| <img src="assets/img/koyu.webp" alt="Dark theme"><br><sub>Dark: follows Windows, one click to switch</sub> | <img src="assets/img/panel.webp" alt="Working folder"><br><sub>Folders: your documents, nothing more</sub> |
+| <img src="assets/img/bant-en.webp" alt="Screenplay mode"><br><sub>Screenplays: .fountain in, .fountain out</sub> | <img src="assets/img/yaz-en.webp" alt="Book mode"><br><sub>Books: each document keeps its own typeface</sub> |
+| <img src="assets/img/koyu.webp" alt="Dark theme"><br><sub>Dark: follows Windows, one click to switch</sub> | <img src="assets/img/dosya-en.webp" alt="Chapter outline"><br><sub>Long documents: chapters listed beside the page</sub> |
 
 ## What is in the box
 
@@ -58,7 +58,7 @@ English is the primary language at the root; Turkish mirrors it under `/tr/` wit
 
 
 - The hero is a real writing surface: visitors type into it, and selecting text raises the same five colors the app shows (`CUBUK_RENKLERI` in the app's `src/app.js`).
-- Screenshots come from the app repository (`divit/magaza/goruntuler/`); regenerate the webp set when the store art changes.
+- Screenshots come from the app repository (`divit/magaza/goruntuler/`); regenerate the webp set with `python araclar/gorsel-kirp.py <goruntuler> assets/img` when the store art changes.
 - Absolute URLs in canonical, hreflang, sitemap, robots and the OG tags point at the GitHub Pages address. Connecting a custom domain (e.g. `divit.app`) means updating those, plus the paths in `404.html`.
 - Local preview: any static server, e.g. `npx serve .`
 

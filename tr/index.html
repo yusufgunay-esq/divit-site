@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Divit — Windows için sade yazı masası</title>
+  <title>Divit: Windows için sade yazı masası</title>
   <meta name="description" content="Divit, yazarken kod değil yazı gösteren sade bir Windows yazma uygulaması. Markdown, gerçek renk, çevrimdışı, 8 dil. Microsoft Store'dan indirin.">
   <link rel="canonical" href="https://yusufgunay-esq.github.io/divit-site/tr/">
   <link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/divit-site/tr/">
@@ -12,7 +12,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Divit">
-  <meta property="og:title" content="Divit — Yazı masanız">
+  <meta property="og:title" content="Divit: yazı masanız">
   <meta property="og:description" content="Açtığınız anda yazmaya hazır, sade ve çevrimdışı bir Windows yazma uygulaması. Markdown, gerçek renk, 8 dil.">
   <meta property="og:url" content="https://yusufgunay-esq.github.io/divit-site/tr/">
   <meta property="og:image" content="https://yusufgunay-esq.github.io/divit-site/assets/img/og.png">
@@ -22,7 +22,8 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="theme-color" content="#FAF8F4">
+  <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1A17" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="../assets/img/favicon-48.png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -33,28 +34,91 @@
   <script src="../assets/site.js" defer></script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Divit",
-    "operatingSystem": "Windows 10, Windows 11",
-    "applicationCategory": "ProductivityApplication",
-    "description": "Sade ve çevrimdışı bir Windows markdown yazma uygulaması. Yazarken kod değil yazı gösterir; gerçek renk, senaryo ve kitap kipleri, 8 dil.",
-    "url": "https://yusufgunay-esq.github.io/divit-site/tr/",
-    "installUrl": "https://apps.microsoft.com/detail/9PMPC54QC459",
-    "sameAs": ["https://apps.microsoft.com/detail/9PMPC54QC459"],
-    "inLanguage": ["tr", "en", "de", "es", "fr", "ar", "ja", "ko"],
-    "offers": {
-      "@type": "Offer",
-      "price": "39.99",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yusufgunay-esq.github.io/divit-site/#site",
+      "name": "Divit",
+      "url": "https://yusufgunay-esq.github.io/divit-site/",
+      "inLanguage": [
+        "en",
+        "tr"
+      ]
     },
-    "author": {
-      "@type": "Person",
-      "name": "Yusuf Günay"
+    {
+      "@type": "SoftwareApplication",
+      "name": "Divit",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "ProductivityApplication",
+      "description": "Sade ve çevrimdışı bir Windows markdown yazma uygulaması. Yazarken kod değil yazı gösterir; gerçek renk, senaryo ve kitap kipleri, 8 dil.",
+      "url": "https://yusufgunay-esq.github.io/divit-site/tr/",
+      "installUrl": "https://apps.microsoft.com/detail/9PMPC54QC459",
+      "sameAs": [
+        "https://apps.microsoft.com/detail/9PMPC54QC459"
+      ],
+      "inLanguage": [
+        "tr",
+        "en",
+        "de",
+        "es",
+        "fr",
+        "ar",
+        "ja",
+        "ko"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "39.99",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Yusuf Günay"
+      },
+      "image": "https://yusufgunay-esq.github.io/divit-site/assets/img/og.png"
     },
-    "image": "https://yusufgunay-esq.github.io/divit-site/assets/img/og.png"
-  }
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Divit internet bağlantısı ister mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Divit internet olmadan açılır, yazar ve kaydeder. Sesle yazma, yerel ses modelini yalnız siz istediğinizde indirir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Abonelik mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Divit Microsoft Store'da tek seferlik satın alınır. Abonelik yok, reklam yok, izleme yok."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Belgelerim hangi biçimde saklanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kendi klasörlerinizde, her düzenleyicinin açabildiği düz .md dosyaları olarak. Word (.docx) ve PDF olarak da dışa aktarabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi Windows sürümlerinde çalışır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows 10 ve Windows 11."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -79,11 +143,11 @@
 
     <section class="giris">
       <div class="kap">
-        <p class="etiket" data-beliren>Windows için yazı masası</p>
-        <h1 data-beliren>Yazı masanız<span class="nokta">.</span></h1>
-        <p class="giris-alt" data-beliren>Açtığınız anda yazmaya hazır, sade bir metin uygulaması. Kalabalık yok, ayar yok, hesap yok.</p>
+        <p class="etiket">Windows için yazı masası</p>
+        <h1>Yazı masanız<span class="nokta">.</span></h1>
+        <p class="giris-alt">Açtığınız anda yazmaya hazır, sade bir metin uygulaması. Kalabalık yok, ayar yok, hesap yok.</p>
 
-        <div class="kagit" data-beliren>
+        <div class="kagit">
           <div class="kagit-alan bos" id="dene" contenteditable="true" role="textbox" aria-multiline="true"
                aria-label="Deneme yazı alanı" spellcheck="false" data-yer="Buraya bir cümle yazın." data-dene></div>
           <div class="kagit-alt">
@@ -92,7 +156,7 @@
           </div>
         </div>
 
-        <div class="eylem" data-beliren>
+        <div class="eylem">
           <a class="dugme" href="https://apps.microsoft.com/detail/9PMPC54QC459">
             <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect width="6.5" height="6.5"/><rect x="7.5" width="6.5" height="6.5"/><rect y="7.5" width="6.5" height="6.5"/><rect x="7.5" y="7.5" width="6.5" height="6.5"/></svg>
             Microsoft Store'dan indir
@@ -112,7 +176,7 @@
             <p>Markdown'ı siz yazarsınız, Divit ekranda biçimi gösterir. Başlıklar başlık gibi durur, listeler liste gibi akar. Kaynak kodu hiç görünmez.</p>
           </div>
           <figure data-beliren>
-            <img src="../assets/img/senaryo.webp" alt="Divit'te senaryo kipinde yazılmış bir sahne" width="2000" height="1125" loading="lazy">
+            <img src="../assets/img/yaz.webp" alt="Divit'te kitap kipinde bölüm başlığı ve metin" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -123,7 +187,7 @@
             <p>Bir kelimeyi vurgulayacaksanız seçin; üstünde beliren renklerden birine dokunun. Geri almak için aynı yerden silin. Renk, sayfanın tek renkli şeyi olarak kalır.</p>
           </div>
           <figure class="ters" data-beliren>
-            <img src="../assets/img/renk.webp" alt="Metin seçiliyken beliren renk çubuğu" width="2000" height="1125" loading="lazy">
+            <img src="../assets/img/renk.webp" alt="Divit'te seçili metnin üstünde beliren renk çubuğu" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -134,7 +198,7 @@
             <p>Belgeler .md olarak kendi klasörünüzde durur. Hesap, bulut, kilit yok. İnternet olmadan da açılır, yazar, kaydedersiniz.</p>
           </div>
           <figure data-beliren>
-            <img src="../assets/img/panel.webp" alt="Divit'te çalışma klasörü ve belge şeridi" width="2000" height="1125" loading="lazy">
+            <img src="../assets/img/dosya.webp" alt="Divit'te uzun bir belgenin yanında bölüm listesi" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -145,7 +209,7 @@
             <p>Divit, Windows'un temasını izler. Gece yazarken gözünüzü yormaz; istediğinizde tek tıkla değişir.</p>
           </div>
           <figure class="ters" data-beliren>
-            <img src="../assets/img/koyu.webp" alt="Divit'in koyu temasında yazı" width="2000" height="1125" loading="lazy">
+            <img src="../assets/img/koyu.webp" alt="Divit'in koyu temasında yazı" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -155,7 +219,7 @@
     <section class="bant">
       <div class="kap">
         <figure data-beliren>
-          <img src="../assets/img/kitap.webp" alt="Divit'te kitap kipinde yazılmış bir sayfa" width="2000" height="1125" loading="lazy">
+          <img src="../assets/img/bant.webp" alt="Divit'te yazılmış bir senaryo sahnesi" width="2000" height="1000" loading="lazy">
           <figcaption>Roman da, senaryo da, not da aynı masada. Her belge kendi yazı tipiyle açılır.</figcaption>
         </figure>
       </div>
@@ -198,6 +262,31 @@
           <div class="ozellik" data-beliren>
             <h3>Çalışma klasörü</h3>
             <p>Bir klasör gösterin, belgeleriniz alt alta dursun. Proje dosyası, gizli klasör yok.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ozellikler sss" aria-labelledby="sss-baslik">
+      <div class="kap">
+        <p class="etiket" data-beliren>Sorular</p>
+        <h2 id="sss-baslik" data-beliren>Almadan önce sorulanlar.</h2>
+        <div class="ozellik-izgara">
+          <div class="ozellik" data-beliren>
+            <h3>Divit internet bağlantısı ister mi?</h3>
+            <p>Hayır. Divit internet olmadan açılır, yazar ve kaydeder. Sesle yazma, yerel ses modelini yalnız siz istediğinizde indirir.</p>
+          </div>
+          <div class="ozellik" data-beliren>
+            <h3>Abonelik mi?</h3>
+            <p>Hayır. Divit Microsoft Store'da tek seferlik satın alınır. Abonelik yok, reklam yok, izleme yok.</p>
+          </div>
+          <div class="ozellik" data-beliren>
+            <h3>Belgelerim hangi biçimde saklanır?</h3>
+            <p>Kendi klasörlerinizde, her düzenleyicinin açabildiği düz .md dosyaları olarak. Word (.docx) ve PDF olarak da dışa aktarabilirsiniz.</p>
+          </div>
+          <div class="ozellik" data-beliren>
+            <h3>Hangi Windows sürümlerinde çalışır?</h3>
+            <p>Windows 10 ve Windows 11.</p>
           </div>
         </div>
       </div>

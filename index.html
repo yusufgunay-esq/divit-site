@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Divit — a writing desk for Windows</title>
+  <title>Divit: a calm writing desk for Windows</title>
   <meta name="description" content="Divit is a calm, offline writing app for Windows. You write markdown, you see prose, never markup. Real color, 8 languages. Get it on Microsoft Store.">
   <link rel="canonical" href="https://yusufgunay-esq.github.io/divit-site/">
   <link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/divit-site/">
@@ -12,7 +12,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Divit">
-  <meta property="og:title" content="Divit — Your writing desk">
+  <meta property="og:title" content="Divit: your writing desk">
   <meta property="og:description" content="A calm, offline writing app for Windows. Open it and write. Markdown, real color, 8 languages.">
   <meta property="og:url" content="https://yusufgunay-esq.github.io/divit-site/">
   <meta property="og:image" content="https://yusufgunay-esq.github.io/divit-site/assets/img/og.png">
@@ -22,7 +22,8 @@
   <meta property="og:locale:alternate" content="tr_TR">
   <meta name="twitter:card" content="summary_large_image">
 
-  <meta name="theme-color" content="#FAF8F4">
+  <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1A17" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -33,28 +34,91 @@
   <script src="assets/site.js" defer></script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Divit",
-    "operatingSystem": "Windows 10, Windows 11",
-    "applicationCategory": "ProductivityApplication",
-    "description": "A calm, offline markdown writing app for Windows. It shows prose while you write, with real color, screenplay and book modes, in 8 languages.",
-    "url": "https://yusufgunay-esq.github.io/divit-site/",
-    "installUrl": "https://apps.microsoft.com/detail/9PMPC54QC459",
-    "sameAs": ["https://apps.microsoft.com/detail/9PMPC54QC459"],
-    "inLanguage": ["tr", "en", "de", "es", "fr", "ar", "ja", "ko"],
-    "offers": {
-      "@type": "Offer",
-      "price": "39.99",
-      "priceCurrency": "USD"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yusufgunay-esq.github.io/divit-site/#site",
+      "name": "Divit",
+      "url": "https://yusufgunay-esq.github.io/divit-site/",
+      "inLanguage": [
+        "en",
+        "tr"
+      ]
     },
-    "author": {
-      "@type": "Person",
-      "name": "Yusuf Günay"
+    {
+      "@type": "SoftwareApplication",
+      "name": "Divit",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "ProductivityApplication",
+      "description": "A calm, offline markdown writing app for Windows. It shows prose while you write, with real color, screenplay and book modes, in 8 languages.",
+      "url": "https://yusufgunay-esq.github.io/divit-site/",
+      "installUrl": "https://apps.microsoft.com/detail/9PMPC54QC459",
+      "sameAs": [
+        "https://apps.microsoft.com/detail/9PMPC54QC459"
+      ],
+      "inLanguage": [
+        "tr",
+        "en",
+        "de",
+        "es",
+        "fr",
+        "ar",
+        "ja",
+        "ko"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "39.99",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Yusuf Günay"
+      },
+      "image": "https://yusufgunay-esq.github.io/divit-site/assets/img/og.png"
     },
-    "image": "https://yusufgunay-esq.github.io/divit-site/assets/img/og.png"
-  }
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Divit need an internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Divit opens, writes and saves with no internet at all. Voice dictation downloads its local speech model only when you ask for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Divit is a one-time purchase on Microsoft Store. No subscription, no ads, no tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What format are my documents in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Plain .md files in your own folders, readable by any editor. You can also export to Word (.docx) and PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Windows versions does it run on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows 10 and Windows 11."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -79,11 +143,11 @@
 
     <section class="giris">
       <div class="kap">
-        <p class="etiket" data-beliren>A writing desk for Windows</p>
-        <h1 data-beliren>Your writing desk<span class="nokta">.</span></h1>
-        <p class="giris-alt" data-beliren>Ready the moment you open it. No clutter, no setup, no account.</p>
+        <p class="etiket">A writing desk for Windows</p>
+        <h1>Your writing desk<span class="nokta">.</span></h1>
+        <p class="giris-alt">Ready the moment you open it. No clutter, no setup, no account.</p>
 
-        <div class="kagit" data-beliren>
+        <div class="kagit">
           <div class="kagit-alan bos" id="dene" contenteditable="true" role="textbox" aria-multiline="true"
                aria-label="Try writing here" spellcheck="false" data-yer="Write a sentence here." data-dene></div>
           <div class="kagit-alt">
@@ -92,7 +156,7 @@
           </div>
         </div>
 
-        <div class="eylem" data-beliren>
+        <div class="eylem">
           <a class="dugme" href="https://apps.microsoft.com/detail/9PMPC54QC459">
             <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><rect width="6.5" height="6.5"/><rect x="7.5" width="6.5" height="6.5"/><rect y="7.5" width="6.5" height="6.5"/><rect x="7.5" y="7.5" width="6.5" height="6.5"/></svg>
             Get it on Microsoft Store
@@ -112,7 +176,7 @@
             <p>You write the markdown; Divit shows the result on screen. Headlines look like headlines, lists flow like lists. The source code never shows.</p>
           </div>
           <figure data-beliren>
-            <img src="assets/img/senaryo.webp" alt="A scene written in Divit's screenplay mode" width="2000" height="1125" loading="lazy">
+            <img src="assets/img/yaz-en.webp" alt="A chapter heading and prose in Divit's book mode" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -123,7 +187,7 @@
             <p>Select a word and tap one of the colors that appear above it. Clear it from the same place. Color stays the only color on the page.</p>
           </div>
           <figure class="ters" data-beliren>
-            <img src="assets/img/renk.webp" alt="A color bar appearing above selected text" width="2000" height="1125" loading="lazy">
+            <img src="assets/img/renk-en.webp" alt="The color bar above selected text in Divit" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -134,7 +198,7 @@
             <p>Documents live as plain .md files in your own folders. No account, no cloud, no lock-in. It opens, writes and saves with no internet at all.</p>
           </div>
           <figure data-beliren>
-            <img src="assets/img/panel.webp" alt="A working folder and the document strip in Divit" width="2000" height="1125" loading="lazy">
+            <img src="assets/img/dosya-en.webp" alt="Chapters listed beside a long document in Divit" width="1600" height="720" loading="lazy">
           </figure>
         </div>
 
@@ -145,7 +209,7 @@
             <p>Divit follows the Windows theme. Night writing stays calm, and one click switches whenever you like.</p>
           </div>
           <figure class="ters" data-beliren>
-            <img src="assets/img/koyu.webp" alt="Writing in Divit's dark theme" width="2000" height="1125" loading="lazy">
+            <img src="assets/img/koyu.webp" alt="Writing in Divit's dark theme" width="1600" height="1000" loading="lazy">
           </figure>
         </div>
 
@@ -155,7 +219,7 @@
     <section class="bant">
       <div class="kap">
         <figure data-beliren>
-          <img src="assets/img/kitap.webp" alt="A page written in Divit's book mode" width="2000" height="1125" loading="lazy">
+          <img src="assets/img/bant-en.webp" alt="A screenplay scene written in Divit" width="2000" height="1000" loading="lazy">
           <figcaption>Novels, screenplays and notes on the same desk. Each document opens in its own typeface.</figcaption>
         </figure>
       </div>
@@ -198,6 +262,31 @@
           <div class="ozellik" data-beliren>
             <h3>Working folder</h3>
             <p>Point Divit at a folder and your documents line up. No project files, no hidden folders.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ozellikler sss" aria-labelledby="sss-baslik">
+      <div class="kap">
+        <p class="etiket" data-beliren>Questions</p>
+        <h2 id="sss-baslik" data-beliren>Asked before buying.</h2>
+        <div class="ozellik-izgara">
+          <div class="ozellik" data-beliren>
+            <h3>Does Divit need an internet connection?</h3>
+            <p>No. Divit opens, writes and saves with no internet at all. Voice dictation downloads its local speech model only when you ask for it.</p>
+          </div>
+          <div class="ozellik" data-beliren>
+            <h3>Is it a subscription?</h3>
+            <p>No. Divit is a one-time purchase on Microsoft Store. No subscription, no ads, no tracking.</p>
+          </div>
+          <div class="ozellik" data-beliren>
+            <h3>What format are my documents in?</h3>
+            <p>Plain .md files in your own folders, readable by any editor. You can also export to Word (.docx) and PDF.</p>
+          </div>
+          <div class="ozellik" data-beliren>
+            <h3>Which Windows versions does it run on?</h3>
+            <p>Windows 10 and Windows 11.</p>
           </div>
         </div>
       </div>
