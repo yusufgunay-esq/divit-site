@@ -456,6 +456,19 @@ h1, h2, h3, p { margin: 0; }
   font-size: 0.78rem;
   color: var(--silik);
 }
+.alt-imza {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.ithaf {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  color: var(--soluk);
+}
 .alt nav {
   display: flex;
   gap: 24px;
